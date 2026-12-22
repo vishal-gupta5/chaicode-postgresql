@@ -90,5 +90,5 @@ LIMIT 3 OFFSET 3; -- It will skip top 3 rows
 
 
 --! DQL --> Data Query Language
-+
+
 
