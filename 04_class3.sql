@@ -56,7 +56,20 @@ FROM smart_watches_seles;
 
 -- ! MIN, MAX in table
 
+/*
 SELECT
     MIN(price_per_unit) as cheapest,
     MAX(price_per_unit) as costliest
 FROM smart_watches_seles;
+*/
+
+
+-- ! Group by using brand
+
+SELECT
+    brand,
+    SUM(units_sold) as total_units_sold
+FROM smart_watches_seles
+GROUP BY brand;
+
+
