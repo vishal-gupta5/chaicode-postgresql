@@ -10,7 +10,7 @@ CREATE TABLE smart_watches_seles (
 );
 */
 
-
+/*
 INSERT INTO smart_watches_seles
 (brand, model, city, units_sold, price_per_unit, seles_date)
 VALUES
@@ -29,3 +29,9 @@ VALUES
 ('Noise', 'ColorFit Ultra 3', 'Mumbai', 55, 5999.00, '2026-02-08'),
 ('boAt', 'Storm Call 3', 'Delhi', 60, 2499.00, '2026-02-12'),
 ('Garmin', 'Fenix 7', 'Jaipur', 6, 69999.00, '2026-02-15');
+*/
+
+-- SELECT * from smart_watches_seles;
+
+SELECT COUNT(*) as total_transactions
+FROM smart_watches_seles;
