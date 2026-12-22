@@ -39,6 +39,18 @@
  */
 
 
--- ! total revenue
+-- ! Sum :- total revenue
+/*
 SELECT SUM(units_sold * price_per_unit) as total_revenue
 FROM smart_watches_seles;
+*/
+
+-- ! Average
+
+/*
+SELECT
+    AVG(price_per_unit) as average_price
+FROM smart_watches_seles;
+*/
+
+
