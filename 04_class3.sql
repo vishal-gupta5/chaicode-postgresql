@@ -66,10 +66,19 @@ FROM smart_watches_seles;
 
 -- ! Group by using brand
 
+/*
 SELECT
     brand,
     SUM(units_sold) as total_units_sold
 FROM smart_watches_seles
 GROUP BY brand;
+*/
 
+-- ! ORDER BY
 
+SELECT
+    brand,
+    SUM(units_sold) as total_units_sold
+FROM smart_watches_seles
+GROUP BY brand
+ORDER BY total_units_sold DESC;
