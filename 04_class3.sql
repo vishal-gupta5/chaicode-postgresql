@@ -87,6 +87,7 @@ ORDER BY total_units_sold DESC;
 
 --! GROUP BY WITH MULTIPLE COLUMN
 
+/*
 SELECT
     city,
     brand,
@@ -94,3 +95,13 @@ SELECT
 FROM smart_watches_seles
 GROUP BY city, brand
 ORDER BY city ASC, brand DESC;
+*/
+
+--! HAVING CLAUSE
+
+SELECT
+    brand,
+    SUM(units_sold) AS total_units
+FROM smart_watches_seles
+GROUP BY brand
+HAVING SUM(units_sold) > 20;
