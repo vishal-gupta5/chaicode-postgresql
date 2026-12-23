@@ -99,9 +99,11 @@ ORDER BY city ASC, brand DESC;
 
 --! HAVING CLAUSE
 
+/*
 SELECT
     brand,
     SUM(units_sold) AS total_units
 FROM smart_watches_seles
 GROUP BY brand
 HAVING SUM(units_sold) > 20;
+*/
