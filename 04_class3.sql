@@ -76,9 +76,21 @@ GROUP BY brand;
 
 -- ! ORDER BY
 
+/*
 SELECT
     brand,
     SUM(units_sold) as total_units_sold
 FROM smart_watches_seles
 GROUP BY brand
 ORDER BY total_units_sold DESC;
+*/
+
+--! GROUP BY WITH MULTIPLE COLUMN
+
+SELECT
+    city,
+    brand,
+    SUM(units_sold) as units
+FROM smart_watches_seles
+GROUP BY city, brand
+ORDER BY city ASC, brand DESC;
